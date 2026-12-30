@@ -1,0 +1,8 @@
+{
+  "name": "VIORA AI",
+  "short_name": "VIORA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07030f",
+  "theme_color": "#1b0a33"
+}
