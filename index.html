@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VIORA | StarBullet Tech</title>
+  <meta name="theme-color" content="#0b0318">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="VIORA">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" href="assets/logo-192.png">
+  <link rel="apple-touch-icon" href="assets/logo-512.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Audiowide&family=Bodoni+Moda:ital,wght@0,500;0,700;1,500&family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;600;700&family=Dancing+Script:wght@500;700&family=Great+Vibes&family=Italiana&family=JetBrains+Mono:wght@400;500;600&family=Lobster&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Marcellus&family=Orbitron:wght@500;600;700&family=Outfit:wght@400;500;600;700&family=Pacifico&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&family=Sacramento&family=Sora:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@500;600;700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+  <!-- OFFICIAL VIORA OPENING DISPLAY -->
+  <div id="viora-opening-screen" class="viora-opening-screen" role="dialog" aria-label="Welcome to VIORA">
+    <img src="assets/opening_splash.webp" alt="VIORA — The Future Is Personal" class="viora-opening-img">
+    <div class="viora-opening-credit" aria-label="Created by StarBullet Tech">
+      <span class="voc-line" aria-hidden="true"></span>
+      <span class="voc-text">Created by <strong>StarBullet Tech</strong></span>
+      <span class="voc-line" aria-hidden="true"></span>
+    </div>
+    <button type="button" class="viora-opening-skip" id="viora-opening-skip" aria-label="Skip opening">Skip</button>
+  </div>
+
+  <!-- Opening Interface: VIORA 3-Slide Futuristic Intro Slideshow -->
+  <section id="viora-splash" class="viora-splash" role="dialog" aria-modal="true" aria-label="VIORA Intro Slideshow">
+    <button type="button" id="viora-skip-btn" class="viora-splash-skip" aria-label="Skip intro">Skip</button>
+
+    <div class="viora-slides">
+      <!-- Slide 1: Luxury Brand Identity -->
+      <div class="viora-slide is-active" data-slide="0">
+        <div class="viora-tile-stage" aria-hidden="true">
+          <svg class="viora-tile-reticle" viewBox="0 0 180 180" width="176" height="176" fill="none">
+            <circle cx="90" cy="90" r="84" stroke="rgba(216,180,254,0.22)" stroke-width="1" stroke-dasharray="6 8"/>
+            <circle cx="90" cy="90" r="74" stroke="rgba(240,171,252,0.16)" stroke-width="1"/>
+            <path d="M90 2V12M90 168V178M2 90H12M168 90H178" stroke="rgba(245,208,254,0.48)" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+          <div class="viora-splash-tile viora-logo-enhanced"><img src="assets/logo.webp" alt="VIORA official logo" width="136" height="136" decoding="async"><span class="viora-logo-star-flare" aria-hidden="true"></span></div>
+        </div>
+        <h1 class="viora-splash-wordmark" aria-label="VIORA"><span id="viora-type-text"></span><span class="viora-type-cursor" id="viora-type-cursor" aria-hidden="true"></span></h1>
+        <div class="viora-splash-tagline">SMART &middot; RELIABLE &middot; ORCHID AI</div>
+      </div>
+
+      <!-- Slide 2: Core Capabilities -->
+      <div class="viora-slide" data-slide="1">
+        <div class="viora-slide-kicker">INTELLIGENT FEATURES</div>
+        <h2 class="viora-slide-heading">Built to listen, respond, and move with you</h2>
+        <div class="viora-slide-chips">
+          <div class="viora-slide-chip">
+            <span class="viora-chip-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                <line x1="12" y1="19" x2="12" y2="22"/>
+              </svg>
+            </span>
+            <span class="viora-chip-copy">
+              <span class="viora-chip-title">Live Chat</span>
+              <span class="viora-chip-sub">Earpiece &amp; speaker voice mode</span>
+            </span>
+          </div>
+          <div class="viora-slide-chip">
+            <span class="viora-chip-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <ellipse cx="12" cy="12" rx="9" ry="3.8"/>
+                <path d="M12 3a14 14 0 0 1 0 18"/>
+              </svg>
+            </span>
+            <span class="viora-chip-copy">
+              <span class="viora-chip-title">360&deg; Avatar</span>
+              <span class="viora-chip-sub">Rotate freely with your fingers</span>
+            </span>
+          </div>
+          <div class="viora-slide-chip">
+            <span class="viora-chip-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2 14.5 9.5 22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5L12 2Z"/>
+              </svg>
+            </span>
+            <span class="viora-chip-copy">
+              <span class="viora-chip-title">Clap to Wake</span>
+              <span class="viora-chip-sub">Hands-free instant activation</span>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3: Loading Into Main App -->
+      <div class="viora-slide" data-slide="2">
+        <div class="viora-loader-emblem" aria-hidden="true">
+          <svg viewBox="0 0 96 96" width="88" height="88" fill="none">
+            <circle cx="48" cy="48" r="44" stroke="rgba(216,180,254,0.28)" stroke-width="1" stroke-dasharray="5 6"/>
+            <circle cx="48" cy="48" r="34" stroke="rgba(240,171,252,0.42)" stroke-width="1.2"/>
+            <polygon points="48,18 68,48 48,78 28,48" stroke="rgba(245,208,254,0.72)" stroke-width="1.3" fill="rgba(168,85,247,0.16)"/>
+            <path d="M48 30L52.2 43.8L66 48L52.2 52.2L48 66L43.8 52.2L30 48L43.8 43.8L48 30Z" fill="#f5d0fe"/>
+          </svg>
+        </div>
+        <div class="viora-slide-kicker">STARBULLET TECH</div>
+        <h2 class="viora-slide-heading">Launching VIORA&hellip;</h2>
+        <div class="viora-slide-loader" aria-hidden="true">
+          <div class="viora-slide-loader-bar" id="viora-loader-bar"></div>
+        </div>
+        <div class="viora-splash-tagline" style="margin-top:16px;">READY WHEN YOU ARE</div>
+      </div>
+    </div>
+
+    <div class="viora-splash-footer">
+      <div class="viora-slide-dots" role="tablist" aria-label="Intro slides">
+        <button type="button" class="viora-slide-dot is-active" data-go="0" aria-label="Slide 1"></button>
+        <button type="button" class="viora-slide-dot" data-go="1" aria-label="Slide 2"></button>
+        <button type="button" class="viora-slide-dot" data-go="2" aria-label="Slide 3"></button>
+      </div>
+      <span class="viora-splash-org">StarBullet Tech</span>
+    </div>
+  </section>
+
+  <div class="ambient-layer" aria-hidden="true">
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+    <div class="aurora aurora-3"></div>
+    <canvas id="starlight-bg"></canvas>
+  </div>
+
+  <div class="scrim" id="scrim"></div>
+
+  <div class="workspace">
+    <!-- Side Navigation Bar -->
+    <aside class="sidebar" id="sidebar" aria-label="Side navigation">
+      <div class="sidebar-brand-row">
+        <div class="sidebar-brand">
+          <div class="logo-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L14.9 9.1L22 12L14.9 14.9L12 22L9.1 14.9L2 12L9.1 9.1L12 2Z"/>
+            </svg>
+          </div>
+          <div class="brand-copy">
+            <div class="wordmark-row">
+              <span class="wordmark">VIORA</span>
+              <span class="core-pill">AI</span>
+            </div>
+            <span class="brand-sub">StarBullet Tech</span>
+          </div>
+        </div>
+        <button type="button" class="icon-btn" id="sidebar-close-btn" title="Close menu" aria-label="Close side navigation">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <button type="button" class="new-chat-btn" id="side-new-chat" title="New Chat">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round">
+          <path d="M12 5v14M5 12h14"/>
+        </svg>
+        <span>New Chat</span>
+      </button>
+
+      <div class="sidebar-nav-section">
+        <div class="side-section-label">Navigation</div>
+        <div class="side-nav">
+          <button type="button" class="side-link active" id="nav-home" title="Chat Studio">
+            <span class="s-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+            </span>
+            <span class="link-label">Chat Studio</span>
+          </button>
+
+          <button type="button" class="side-link" data-cmd="Give me my system status" title="System status">
+            <span class="s-icon rose">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+              </svg>
+            </span>
+            <span class="link-label">System status</span>
+          </button>
+
+          <button type="button" class="side-link" data-cmd="Read my notes" title="My notes">
+            <span class="s-icon lilac">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="8" y1="13" x2="16" y2="13"/>
+                <line x1="8" y1="17" x2="13" y2="17"/>
+              </svg>
+            </span>
+            <span class="link-label">My notes</span>
+          </button>
+
+          <button type="button" class="side-link" data-cmd="Explain what is on my screen" title="Read screen">
+            <span class="s-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                <line x1="8" y1="21" x2="16" y2="21"/>
+                <line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+            </span>
+            <span class="link-label">Read screen</span>
+          </button>
+
+          <button type="button" class="side-link" id="nav-about-ai" title="About Viora AI">
+            <span class="s-icon rose">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z"/>
+              </svg>
+            </span>
+            <span class="link-label">About Viora AI</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="history-box" aria-label="Chat and search history">
+        <div class="history-head">
+          <div class="side-section-label">History</div>
+          <button type="button" class="hist-clear-btn" id="hist-clear-btn" title="Clear saved history">Clear</button>
+        </div>
+        <div class="hist-tabs" role="tablist" aria-label="History view">
+          <button type="button" class="hist-tab active" id="tab-chats" role="tab" aria-selected="true">Chats</button>
+          <button type="button" class="hist-tab" id="tab-searches" role="tab" aria-selected="false">Searches</button>
+        </div>
+        <div class="history-panel" id="history-panel"></div>
+      </div>
+
+      <div class="sidebar-settings-wrap" id="sidebar-settings-wrap">
+        <button type="button" class="side-settings-toggle" id="side-settings-toggle" aria-label="Open Settings page" onclick="var sb=document.getElementById('sidebar');var sc=document.getElementById('scrim');var sp=document.getElementById('settings-page');if(sb)sb.classList.remove('open');if(sc)sc.classList.remove('open');if(sp){sp.removeAttribute('hidden');sp.classList.add('open');sp.style.setProperty('display','flex','important');}">
+          <span class="sst-left">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="3"/>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+            </svg>
+            <span>Settings</span>
+          </span>
+          <span class="sst-caret" aria-hidden="true">›</span>
+        </button>
+      </div>
+      <div class="sidebar-footer sidebar-footer-v2">
+        <div class="sf-credit">Created by <strong>StarBullet Tech</strong></div>
+        <button type="button" class="sf-profile-btn" id="sidebar-user-profile" aria-label="Open profile in Settings" onclick="var sb=document.getElementById('sidebar');var sc=document.getElementById('scrim');var sp=document.getElementById('settings-page');if(sb)sb.classList.remove('open');if(sc)sc.classList.remove('open');if(sp){sp.removeAttribute('hidden');sp.classList.add('open');sp.style.setProperty('display','flex','important');}">
+          <span class="sf-prof-avatar" id="side-prof-avatar" aria-hidden="true">U</span>
+          <span class="sf-prof-meta">
+            <strong id="side-prof-name">Your Profile</strong>
+            <span id="side-prof-sub">Tap to set name &amp; photo</span>
+          </span>
+          <span class="sf-prof-chevron" aria-hidden="true">›</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Primary Column -->
+    <div class="main-column">
+      <!-- Top Line: Brand + System Status + Sound -->
+      <header class="top-bar">
+        <div class="header-left">
+          <button type="button" class="icon-btn menu-btn" id="menu-btn" title="Open menu" aria-label="Open side navigation">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <line x1="3" y1="12" x2="21" y2="12"/>
+              <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+          </button>
+          <h1>VIORA</h1>
+          <span class="header-divider" aria-hidden="true"></span>
+          <p id="status">
+            <span class="status-dot" id="status-dot" aria-hidden="true"></span>
+            <span id="status-text">Checking system…</span>
+          </p>
+        </div>
+
+        <div class="header-right">
+<button type="button" class="sound-pill on" id="sound-toggle" title="Toggle sound chimes" aria-pressed="true">
+            <svg id="sound-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+              <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+              <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+            </svg>
+            <span id="sound-label">Sound On</span>
+          </button>
+
+          <button type="button" class="icon-btn" id="theme-toggle" title="Toggle theme" aria-label="Toggle color theme">
+            <svg id="theme-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+          </button>
+
+          <div class="lang-dropdown" id="lang-dropdown">
+            <button type="button" class="icon-btn" id="lang-btn" title="Language" aria-label="Choose language" aria-haspopup="menu" aria-expanded="false">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="2" y1="12" x2="22" y2="12"/>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </button>
+            <div class="lang-menu" id="lang-menu" role="menu" aria-label="Languages">
+              <button type="button" class="lang-option active" data-lang="en" role="menuitem"><span>English</span><span class="check">✓</span></button>
+              <div class="lang-group-label">Ghana &amp; West Africa</div>
+              <button type="button" class="lang-option" data-lang="tw" role="menuitem"><span>Twi (Ghana)</span><span class="check">✓</span></button>
+              <button type="button" class="lang-option" data-lang="ga" role="menuitem"><span>Ga (Ghana)</span><span class="check">✓</span></button>
+              <button type="button" class="lang-option" data-lang="ee" role="menuitem"><span>Ewe (Ghana)</span><span class="check">✓</span></button>
+              <button type="button" class="lang-option" data-lang="ha" role="menuitem"><span>Hausa (Nigeria)</span><span class="check">✓</span></button>
+              <button type="button" class="lang-option" data-lang="yo" role="menuitem"><span>Yoruba (Nigeria)</span><span class="check">✓</span></button>
+              <button type="button" class="lang-option" data-lang="ig" role="menuitem"><span>Igbo (Nigeria)</span><span class="check">✓</span></button>
+              <button type="button" class="lang-option" data-lang="wo" role="menuitem"><span>Wolof (Senegal)</span><span class="check">✓</span></button>
+              <div class="lang-group-label">East, North &amp; Southern Africa</div>
+              <button type="button" class="lang-option" data-lang="sw" role="menuitem"><span>Swahili (East Africa)</span><span class="check">✓</span></button>
+              <button type="button" class="lang-option" data-lang="am" role="menuitem"><span>Amharic (Ethiopia)</span><span class="check">✓</span></button>
+              <button type="button" class="lang-option" data-lang="zu" role="menuitem"><span>Zulu (South Africa)</span><span class="check">✓</span></button>
+              <button type="button" class="lang-option" data-lang="ar" role="menuitem"><span>Arabic</span><span class="check">✓</span></button>
+              <div class="lang-group-label">Global</div>
+              <button type="button" class="lang-option" data-lang="fr" role="menuitem"><span>French</span><span class="check">✓</span></button>
+              <button type="button" class="lang-option" data-lang="es" role="menuitem"><span>Spanish</span><span class="check">✓</span></button>
+              <button type="button" class="lang-option" data-lang="pt" role="menuitem"><span>Portuguese</span><span class="check">✓</span></button>
+              <button type="button" class="lang-option" data-lang="de" role="menuitem"><span>German</span><span class="check">✓</span></button>
+            </div>
+          </div>
+
+          <button type="button" class="icon-btn" id="clear-btn" title="Clear chat" aria-label="Clear conversation">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Live Conversation Area -->
+      <main id="chat" aria-live="polite">
+        <div class="chat-inner" id="chat-inner"></div>
+      </main>
+
+      <!-- Composer Bar with Mic -->
+      <div class="dock">
+        <div class="dock-inner">
+          <div class="mode-strip" role="tablist" aria-label="Viora Modes">
+            <button type="button" class="mode-pill active" data-mode="chat" role="tab" aria-selected="true">✦ Chat</button>
+            <button type="button" class="mode-pill" data-mode="advice" role="tab" aria-selected="false">♡ Advice</button>
+            <button type="button" class="mode-pill" data-mode="research" role="tab" aria-selected="false">🔍 Research</button>
+            <button type="button" class="mode-pill" data-mode="coding" role="tab" aria-selected="false">⌘ Coding</button>
+            <button type="button" class="mode-pill" data-mode="translate" role="tab" aria-selected="false">⇄ Translate</button>
+            <button type="button" class="mode-pill" data-mode="image" role="tab" aria-selected="false">✧ Image</button>
+            <button type="button" class="mode-pill" data-mode="video" role="tab" aria-selected="false">▸ Video</button>
+            <button type="button" class="mode-pill" data-mode="writing" role="tab" aria-selected="false">✎ Writing</button>
+            <button type="button" class="mode-pill" data-mode="summarize" role="tab" aria-selected="false">≡ Summarize</button>
+            <button type="button" class="mode-pill" data-mode="math" role="tab" aria-selected="false">∑ Math</button>
+            <button type="button" class="mode-pill" data-mode="study" role="tab" aria-selected="false">◈ Study</button>
+            <button type="button" class="mode-pill" data-mode="music" role="tab" aria-selected="false">♪ Music</button>
+          </div>
+
+          <div class="translate-bar" id="translate-bar" aria-label="Translation languages">
+            <select id="tr-from" aria-label="Translate from">
+              <option value="English">English</option>
+              <option value="Twi (Ghana)">Twi (Ghana)</option>
+              <option value="Ga (Ghana)">Ga (Ghana)</option>
+              <option value="Ewe (Ghana)">Ewe (Ghana)</option>
+              <option value="Hausa (Nigeria)">Hausa (Nigeria)</option>
+              <option value="Yoruba (Nigeria)">Yoruba (Nigeria)</option>
+              <option value="Igbo (Nigeria)">Igbo (Nigeria)</option>
+              <option value="Wolof (Senegal)">Wolof (Senegal)</option>
+              <option value="Swahili">Swahili</option>
+              <option value="French">French</option>
+              <option value="Spanish">Spanish</option>
+              <option value="Arabic">Arabic</option>
+              <option value="Portuguese">Portuguese</option>
+              <option value="German">German</option>
+            </select>
+            <button type="button" class="swap-btn" id="tr-swap" title="Swap languages" aria-label="Swap languages">⇄</button>
+            <select id="tr-to" aria-label="Translate to">
+              <option value="Ewe (Ghana)" selected>Ewe (Ghana)</option>
+              <option value="Twi (Ghana)">Twi (Ghana)</option>
+              <option value="Ga (Ghana)">Ga (Ghana)</option>
+              <option value="English">English</option>
+              <option value="Hausa (Nigeria)">Hausa (Nigeria)</option>
+              <option value="Yoruba (Nigeria)">Yoruba (Nigeria)</option>
+              <option value="Igbo (Nigeria)">Igbo (Nigeria)</option>
+              <option value="Wolof (Senegal)">Wolof (Senegal)</option>
+              <option value="Swahili">Swahili</option>
+              <option value="French">French</option>
+              <option value="Spanish">Spanish</option>
+              <option value="Arabic">Arabic</option>
+              <option value="Portuguese">Portuguese</option>
+              <option value="German">German</option>
+            </select>
+          </div>
+
+          <div class="composer-shell" id="composer-shell">
+            <form id="form">
+              <input id="input" placeholder="Ask Viora anything…" autocomplete="off" aria-label="Ask Viora">
+              <button type="button" id="mic-btn" title="Speak to ask Viora (voice search)" aria-label="Speak to ask Viora without typing" aria-pressed="false">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                  <line x1="12" y1="19" x2="12" y2="22"/>
+                </svg>
+              </button>
+              <button type="submit" aria-label="Send message">
+                <span>Send</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"/>
+                  <polyline points="12 5 19 12 12 19"/>
+                </svg>
+              </button>
+            </form>
+
+            <div class="ft-bottom-bar">
+              <button type="button" class="ft-bottom-btn" id="open-freetalk-btn" title="Open Live Chat" aria-label="Open Live Chat display">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span>Live Chat</span>
+              </button>
+            </div>
+
+            <div class="recording-bar" id="recording-bar" role="status" aria-live="polite">
+              <div class="rec-status">
+                <span class="rec-dot" aria-hidden="true"></span>
+                <span class="rec-timer" id="rec-timer">00:00</span>
+                <div class="waveform" id="rec-wave" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <span class="rec-hint" id="rec-hint">Listening…</span>
+              </div>
+              <div class="rec-actions">
+                <button type="button" class="rec-cancel-btn" id="rec-cancel-btn">Cancel</button>
+                <button type="button" class="rec-stop-btn" id="rec-stop-btn">Stop</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Navigation Bar: AI, New Chat, Prompts, Tips, Notes -->
+      <nav class="bottom-nav" aria-label="AI quick navigation">
+        <footer>Created by <span>Bismark Dogbey</span> · StarBullet Tech</footer>
+      </nav>
+    </div>
+  </div>
+
+
+  <!-- LIVE CHAT SCREEN -->
+  <div id="ft-overlay" class="ft-overlay" role="dialog" aria-label="Live Chat" aria-hidden="true" data-ft-layout="stage">
+    <button type="button" class="ft-close-btn" id="ft-close-btn" aria-label="Close Live Chat">✕</button>
+    <div class="ft-center">
+      <div class="ft-call-meta"><div class="ft-call-name">VIORA</div><div class="ft-call-status" id="ft-state">Connecting…</div><div class="ft-call-timer" id="ft-call-timer">00:00</div></div>
+      <div class="ft-layout-switcher"><button type="button" class="ft-layout-pill" data-ft-set="stage">Stage</button><button type="button" class="ft-layout-pill" data-ft-set="split">Split</button><button type="button" class="ft-layout-pill" data-ft-set="subtitle">Subtitle</button><button type="button" class="ft-layout-pill" data-ft-set="sheet">Sheet</button></div>
+      <div class="ft-orb-wrap" id="ft-orb-wrap"><img src="assets/front.webp" alt="VIORA" style="width:100%;height:100%;object-fit:contain;border-radius:50%"></div>
+      <div class="ft-subtitle-card"><span class="ft-sub-tag">VIORA</span><div class="ft-sub-text" id="ft-sub-text">Speak or type below.</div></div>
+      <div class="ft-transcript" id="ft-transcript"></div>
+      <div class="ft-live-feed" id="ft-live-feed"></div>
+      <form class="ft-live-form" id="ft-live-form"><input class="ft-live-input" id="ft-live-input" placeholder="Type to VIORA…" autocomplete="off"><button type="submit" class="ft-live-send">Send</button></form>
+      <div class="ft-vol-row"><span id="ft-audio-label">Speaker</span><input type="range" class="ft-vol-slider" id="ft-vol-slider" min="15" max="100" value="90"><span id="ft-vol-pct">90%</span></div>
+      <div class="ft-call-dock"><div class="ft-dock-btns"><div class="ft-dock-item"><button type="button" class="ft-circle-btn" id="ft-mic-btn" aria-label="Mute">🎙</button><span id="ft-mic-label">Mute</span></div><div class="ft-dock-item"><button type="button" class="ft-circle-btn" id="ft-mode-btn" aria-label="Auto talk">↻</button><span id="ft-mode-label">Auto talk</span></div><div class="ft-dock-item"><button type="button" class="ft-circle-btn" id="ft-speaker-btn" aria-label="Speaker">🔊</button><span id="ft-speaker-label">Speaker</span></div></div></div>
+    </div>
+  </div>
+
+  <!-- SETTINGS SCREEN -->
+  <div id="settings-page" class="settings-page" role="dialog" aria-label="Settings" hidden>
+    <div class="sp-container">
+      <div class="sp-header"><button type="button" class="sp-back-btn" id="settings-back-btn">‹ Back</button><h2 class="sp-title">Settings</h2><span class="sp-header-spacer"></span></div>
+      <div class="sp-body">
+        <p class="sp-sub">Your profile is saved on this device only.</p>
+        <form class="sp-form" id="user-profile-form">
+          <div class="sp-field"><label for="prof-name">Name</label><input class="sp-select" id="prof-name" type="text"></div><div class="sp-field"><label for="prof-age">Age</label><input class="sp-select" id="prof-age" type="number"></div>
+          <div class="sp-field"><label>Gender</label><div class="sp-picker" data-for="prof-gender"><button type="button" class="sp-picker-btn sp-select" aria-expanded="false"><span class="vs-picker-label">Choose</span></button><div class="sp-picker-panel" role="listbox" hidden></div></div><select id="prof-gender" hidden><option value="">Choose</option><option value="Female">Female</option><option value="Male">Male</option><option value="Prefer not to say">Prefer not to say</option></select></div>
+          <div class="sp-field"><label>Education</label><div class="sp-picker" data-for="prof-edu"><button type="button" class="sp-picker-btn sp-select" aria-expanded="false"><span class="vs-picker-label">Choose</span></button><div class="sp-picker-panel" role="listbox" hidden></div></div><select id="prof-edu" hidden><option value="">Choose</option><option value="Primary">Primary</option><option value="Secondary">Secondary</option><option value="University">University</option><option value="Other">Other</option></select></div>
+          <div class="sp-field"><label for="prof-hobbies">Hobbies</label><textarea class="sp-textarea" id="prof-hobbies"></textarea></div>
+          <button type="submit" class="sp-save-btn">Save profile</button>
+          <div class="sp-status" id="prof-status"></div>
+        </form>
+        <p class="sp-sub">Voice</p>
+        <div class="sp-field"><label for="voice-rate">Speed <span id="voice-rate-val"></span></label><input type="range" id="voice-rate" min="0.6" max="1.6" step="0.02" value="1.02"></div>
+        <div class="sp-field"><label for="voice-pitch">Pitch <span id="voice-pitch-val"></span></label><input type="range" id="voice-pitch" min="0.6" max="1.6" step="0.02" value="1.12"></div>
+        <div class="sp-actions"><button type="button" class="sp-save-btn" id="voice-test-btn">Test voice</button><button type="button" class="sp-back-btn" id="replay-intro-btn">Replay intro</button></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+      <script src="app.js" defer></script>
+  <script src="viora-link.js" defer></script>
+</body>
+</html>
